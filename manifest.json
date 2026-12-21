@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Чистый ya.ru",
+  "version": "1.8.0",
+  "description": "Удаляет .feed-ssr.rythm-feed-ssr и .body__content.body__content_feed_yes на ya.ru; очищает .headline, сохраняя .headline__personal.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://ya.ru/*",
+        "https://ya.ru/*",
+        "http://www.ya.ru/*",
+        "https://www.ya.ru/*"
+      ],
+      "css": [
+        "hide.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
