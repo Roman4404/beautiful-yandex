@@ -1,5 +1,7 @@
 # Чистый ya.ru
-
+<div align=center>
+ 	<img alt="icon128" src="icons/icon128.png">
+</div>
 Расширение для Google Chrome, которое делает главную `ya.ru` чище:
 
 - очищает блок `.headline` — все его дочерние элементы удаляются, кроме
