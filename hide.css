@@ -1,9 +1,12 @@
 /*
  * До удаления скрываем ленту целиком, а в .headline — всех потомков, кроме
- * .headline__personal, его родителей и вложенных в него элементов.
+ * .headline__personal, его родителей и вложенных в него элементов. В
+ * .body__content со спейсером скрываем всё, кроме .body__content-spacer.
  */
 .headline
   *:not(.headline__personal):not(.headline__personal *):not(:has(.headline__personal)),
+.body__content:has(.body__content-spacer)
+  *:not(.body__content-spacer):not(.body__content-spacer *):not(:has(.body__content-spacer)),
 .feed-ssr.rythm-feed-ssr,
 .body__content.body__content_feed_yes {
   display: none !important;

@@ -11,18 +11,31 @@
       containerSelector: '.headline',
       keepSelector: '.headline__personal',
     },
+    {
+      containerSelector: '.body__content',
+      keepSelector: '.body__content-spacer',
+      // Чистим только .body__content со спейсером. Остальные .body__content
+      // (например, обёртка поиска) должны остаться нетронутыми.
+      onlyIfKeepExists: true,
+    },
   ];
 
-  function pruneContainer(container, keepSelector) {
+  function pruneContainer(container, keepSelector, onlyIfKeepExists) {
     // Не трогаем контейнеры, которые сами находятся внутри сохраняемого блока.
     if (!container.isConnected || container.closest(keepSelector)) {
+      return;
+    }
+
+    const kept = container.querySelectorAll(keepSelector);
+
+    if (onlyIfKeepExists && kept.length === 0) {
       return;
     }
 
     // Сохраняем каждый подходящий элемент и всю цепочку его родителей.
     const preserved = new Set();
 
-    for (const keep of container.querySelectorAll(keepSelector)) {
+    for (const keep of kept) {
       let node = keep;
 
       while (node && node !== container) {
@@ -55,9 +68,13 @@
       }
     }
 
-    for (const { containerSelector, keepSelector } of PRUNE_RULES) {
+    for (const {
+      containerSelector,
+      keepSelector,
+      onlyIfKeepExists = false,
+    } of PRUNE_RULES) {
       for (const container of document.querySelectorAll(containerSelector)) {
-        pruneContainer(container, keepSelector);
+        pruneContainer(container, keepSelector, onlyIfKeepExists);
       }
     }
   }
