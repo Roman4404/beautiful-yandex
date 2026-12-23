@@ -2,7 +2,13 @@
 <div align=center>
  	<img alt="icon128" src="icons/icon128.png">
 </div>
-Расширение для Google Chrome, которое делает главную ya.ru чище:
+Расширение для Google Chrome, которое делает главную ya.ru чище
+
+## Вкратком что делает расширение
+<div align=center>
+ 	<img alt="imgYandex" src="image/Whats_doing_addon_1_RM.png">
+</div>
+## Подробно что делает расширение
 
 - очищает все блоки `.body__content`, **кроме** поисковой обёртки
   `.search3__wrapper.body__content`: их содержимое (плитки, промо, панель
