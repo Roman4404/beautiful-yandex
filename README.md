@@ -1,4 +1,4 @@
-# Beautiful Yandex (Красивый Яндекс)
+# Beautiful Yandex✨ (Красивый Яндекс)
 <div align=center>
  	<img alt="icon128" src="icons/icon128.png">
 </div>
