@@ -10,7 +10,7 @@
  	<img alt="imgYandex" src="image/Whats_doing_addon_1_RM.png">
 </div>
 
-## Как выглядит Главная страница Яндекс с Beautiful Yandex✨
+## Как выглядит страница с Beautiful Yandex✨
 <div align=center>
  	<img alt="imgYandex" src="image/Whats_doing_addon_2.png">
 </div>
