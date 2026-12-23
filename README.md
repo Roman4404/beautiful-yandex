@@ -5,9 +5,16 @@
 Расширение для Google Chrome, которое делает главную ya.ru чище
 
 ## Вкратком что делает расширение
+Удаляет весь выделенный мусор на изображение
 <div align=center>
  	<img alt="imgYandex" src="image/Whats_doing_addon_1_RM.png">
 </div>
+
+## Как выглядит Главная страница Яндекс с Beautiful Yandex✨
+<div align=center>
+ 	<img alt="imgYandex" src="image/Whats_doing_addon_2.png">
+</div>
+
 ## Подробно что делает расширение
 
 - очищает все блоки `.body__content`, **кроме** поисковой обёртки
