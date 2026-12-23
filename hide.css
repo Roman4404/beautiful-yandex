@@ -1,13 +1,14 @@
 /*
- * До удаления скрываем ленту целиком, а в .headline — всех потомков, кроме
- * .headline__personal, его родителей и вложенных в него элементов. В
- * .body__content со спейсером скрываем всё, кроме .body__content-spacer.
+ * До удаления скрываем .feed-ssr.rythm-feed-ssr и .nova целиком, а в .headline
+ * и .body__content — всех потомков, кроме сохраняемых элементов, их родителей
+ * и вложенных в них элементов. Поисковую обёртку
+ * .search3__wrapper.body__content и всё её содержимое не трогаем.
  */
 .headline
-  *:not(.headline__personal):not(.headline__personal *):not(:has(.headline__personal)),
-.body__content:has(.body__content-spacer)
-  *:not(.body__content-spacer):not(.body__content-spacer *):not(:has(.body__content-spacer)),
-.feed-ssr.rythm-feed-ssr,
-.body__content.body__content_feed_yes {
+  *:not(.headline__personal):not(.headline__personal *):not(:has(.headline__personal)):not(.search3__wrapper):not(.search3__wrapper *),
+.body__content:not(.search3__wrapper)
+  *:not(.body__content-spacer):not(.body__content-spacer *):not(:has(.body__content-spacer)):not(.search3__wrapper):not(.search3__wrapper *),
+.feed-ssr.rythm-feed-ssr:not(.search3__wrapper):not(.search3__wrapper *),
+.nova:not(.search3__wrapper):not(.search3__wrapper *) {
   display: none !important;
 }
